@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid three-quarter shot of an mid forties, softly muscular, separated cleaner, captured on front selfie camera. Scene: office corner at morning, with half-empty water bottle, crumbs on table, TV remote and loose sweater on chair back, cheap earbuds. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: imperfect selfie crop, minor motion blur, subtle lens smear, raw realism, micro glare. Appearance: visible pores, tiny skin blemishes, fine wrinkles, uneven skin tone, messy bun, loose cotton shirt and sweatpants. Pose: sitting on a chair, back slightly curved, touching hair. Expression: tired softness, slightly open lips, gaze sideways. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 4620434081481639077
+TIMESTAMP: 20250916_191717_526
+PROMPT_ID: 6e08c976-0169-41c6-812d-c01cc6df914b
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid forties female, softly muscular
+Profession: cleaner
+Status: separated
+Context: late night before sleep at morning
+Home: half-empty water bottle, crumbs on table, TV remote, loose sweater on chair back, cheap earbuds, warm bedside lamp with blue TV spill
+Imperfections: visible pores, tiny skin blemishes, fine wrinkles, uneven skin tone
+Psychological Detail: subtle insecurity with warmth
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: soft clock tick
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

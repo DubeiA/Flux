@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid three-quarter shot of an fifty years old, slim, divorced barista, captured on cheap phone. Scene: kitchen at morning, with hairbrush with strands, crumbs on table, TV remote and remote on sofa, lip balm, throw blanket. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: imperfect selfie crop, minor motion blur, raw realism, finger smudge. Appearance: asymmetrical smile, tiny skin blemishes, natural body folds, messy bun, oversized hoodie with shorts. Pose: sitting on a chair, back slightly curved, touching hair. Expression: calm focus, parted glossy lips, gaze down to the phone. Texture & Fabric: relaxed neckline with collarbone shadow. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 13037149989757156020
+TIMESTAMP: 20250916_191146_274
+PROMPT_ID: 482bcb29-bd5a-48e2-b1d5-5d2f7cbca9d0
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: fifty years old female, slim
+Profession: barista
+Status: divorced
+Context: late night before sleep at morning
+Home: hairbrush with strands, crumbs on table, TV remote, remote on sofa, lip balm, throw blanket, window light partially blocked by curtains
+Imperfections: asymmetrical smile, tiny skin blemishes, natural body folds
+Psychological Detail: quiet craving for attention
+Sexual Energy: suggestion, not exposure
+Ambient: quiet fridge buzz
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

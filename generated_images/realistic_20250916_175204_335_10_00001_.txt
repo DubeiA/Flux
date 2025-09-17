@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid high shot of an mid forties, softly muscular, divorced accountant, captured on front selfie camera. Scene: office corner at night, with slippers near bed, coffee mug and cheap earbuds, water bottle. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: edge cuts, uncentered framing, raw realism, finger smudge. Appearance: natural body folds, asymmetrical smile, fine wrinkles, slightly messy hair, loose ponytail, soft home T-shirt and leggings. Pose: standing with relaxed shoulders, loosely crossing arms then relaxing. Expression: calm focus, parted glossy lips, gaze slightly above lens. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 3848602045230184093
+TIMESTAMP: 20250916_175449_613
+PROMPT_ID: 844b690f-61c5-45e9-ba3d-a4f460443882
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid forties female, softly muscular
+Profession: accountant
+Status: divorced
+Context: day off at home with chores at night
+Home: slippers near bed, coffee mug, cheap earbuds, water bottle, window light partially blocked by curtains
+Imperfections: natural body folds, asymmetrical smile, fine wrinkles, slightly messy hair
+Psychological Detail: hunger for closeness
+Sexual Energy: suggestion, not exposure
+Ambient: street noise through window
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

@@ -1,0 +1,33 @@
+{
+  "idx": 2,
+  "prompt_id": "c52d1024-2107-45ee-b42d-77c8135618ac",
+  "timestamp": "2025-09-15T18:13:17.521620",
+  "scenario": {
+    "location": "marble bathroom - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "relaxing in spa atmosphere with soft towels, confidently walking with natural hip sway and elegant posture",
+    "appearance": "stunning 24-year-old Eurasian model with unique features and elegant confidence",
+    "body_type": "elegant model figure with natural B-cup breasts and graceful proportions",
+    "clothing": "in fitted yoga outfit with sports bra and form-hugging leggings",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "confidently walking with natural hip sway and elegant posture"
+  },
+  "clip_l": "FEATURED MODEL: stunning 24-year-old Eurasian model with unique features and elegant confidence, elegant model figure with natural B-cup breasts and graceful proportions, WARDROBE: in fitted yoga outfit with sports bra and form-hugging leggings, SCENE: relaxing in spa atmosphere with soft towels, confidently walking with natural hip sway and elegant posture in marble bathroom - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "normal"
+  },
+  "seed": 708946633224361369,
+  "generation_time": 10.615960597991943,
+  "result": {
+    "prompt_id": "c52d1024-2107-45ee-b42d-77c8135618ac",
+    "images": [
+      {
+        "filename": "girl_20250915_181306_907_euler_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

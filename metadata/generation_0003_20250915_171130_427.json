@@ -1,0 +1,33 @@
+{
+  "id": 3,
+  "batch_timestamp": "20250915_171130_427",
+  "timestamp": "2025-09-15T17:11:30.427467",
+  "scenario": {
+    "location": "modern loft - contemporary penthouse living space with city skyline view",
+    "activity": "posing playfully on geometric furniture pieces, sensually adjusting clothing straps with deliberate slow movements",
+    "appearance": "captivating 22-year-old Argentine woman with sophisticated charm and graceful movements",
+    "body_type": "voluptuous woman with impressive posterior curves and natural confidence",
+    "clothing": "in comfortable loungewear that somehow looks incredibly seductive",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "sensually adjusting clothing straps with deliberate slow movements"
+  },
+  "clip_l": "FEATURED MODEL: captivating 22-year-old Argentine woman with sophisticated charm and graceful movements, voluptuous woman with impressive posterior curves and natural confidence, WARDROBE: in comfortable loungewear that somehow looks incredibly seductive, SCENE: posing playfully on geometric furniture pieces, sensually adjusting clothing straps with deliberate slow movements in modern loft - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "normal"
+  },
+  "seed": 2131073428976815628,
+  "generation_time": 10.452199220657349,
+  "result": {
+    "prompt_id": "b35b59fb-6e16-475b-8ce5-3f54996ec8a2",
+    "images": [
+      {
+        "filename": "girl_0003_20250915_171119_977_euler_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

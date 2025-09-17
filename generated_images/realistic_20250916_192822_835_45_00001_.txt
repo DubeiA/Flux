@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid high shot of an early thirties, slim, separated office clerk, captured on front selfie camera. Scene: kitchen at evening, with unmade bed, coffee mug, hairbrush with strands and hair tie on wrist, phone. Lighting: soft kitchen lamp with shadows, imperfect, uneven, phone-like. Composition: edge cuts, uncentered framing, slightly tilted, raw realism, faint chromatic aberration. Appearance: asymmetrical smile, natural body folds, slightly messy hair, soft cellulite texture on thighs, messy bun, old comfy sweater and yoga pants. Pose: leaning forward slightly, hand near waistline. Expression: shy glow, parted glossy lips, gaze into lens. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 17172212601396841759
+TIMESTAMP: 20250916_193108_007
+PROMPT_ID: 93f7515c-88eb-4d48-8003-ca212a4ee538
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early thirties female, slim
+Profession: office clerk
+Status: separated
+Context: evening after work at evening
+Home: unmade bed, coffee mug, hairbrush with strands, hair tie on wrist, phone, soft kitchen lamp with shadows
+Imperfections: asymmetrical smile, natural body folds, slightly messy hair, soft cellulite texture on thighs
+Psychological Detail: loneliness
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: neighbor muffled music
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid three-quarter shot of an early forties, curvy, separated IT support specialist, captured on front selfie camera. Scene: bedroom at afternoon, with open wardrobe door, coffee mug, paper stacks and phone, loose sweater on chair back, water bottle. Lighting: uneven lamp glow + weak daylight, imperfect, uneven, phone-like. Composition: subtle lens smear, minor motion blur, edge cuts, raw realism, faint chromatic aberration. Appearance: soft cellulite texture on thighs, natural body folds, asymmetrical smile, hair tucked behind one ear, simple blouse with jeans. Pose: leaning forward slightly, hand near waistline. Expression: faint smile, light lip bite, gaze down to the phone. Texture & Fabric: fabric stretching naturally over chest. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 13053669128310475434
+TIMESTAMP: 20250916_185514_848
+PROMPT_ID: 2a69f774-0337-4692-bd6e-d9d0b49aa273
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early forties female, curvy
+Profession: IT support specialist
+Status: separated
+Context: day off at home with chores at afternoon
+Home: open wardrobe door, coffee mug, paper stacks, phone, loose sweater on chair back, water bottle, uneven lamp glow + weak daylight
+Imperfections: soft cellulite texture on thighs, natural body folds, asymmetrical smile
+Psychological Detail: nostalgic calm
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: street noise through window
+Micro-motion cue (for video planning): micro tremble in phone hand suggested by blur

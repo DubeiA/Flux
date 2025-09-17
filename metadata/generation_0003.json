@@ -1,0 +1,30 @@
+{
+  "id": 3,
+  "timestamp": "2025-09-15T16:50:06.641612",
+  "scenario": {
+    "location": "designer studio - contemporary penthouse living space with city skyline view",
+    "activity": "sitting cross-legged on designer carpet with natural grace, slowly crossing and uncrossing legs while seated elegantly",
+    "appearance": "captivating 23-year-old Chinese model with mysterious charm and silky straight hair",
+    "body_type": "athletic swimmer build with toned abs and naturally proportioned curves",
+    "clothing": "wearing black French lace lingerie set with matching thigh-high stockings and garter belt",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "slowly crossing and uncrossing legs while seated elegantly"
+  },
+  "clip_l": "FEATURED MODEL: captivating 23-year-old Chinese model with mysterious charm and silky straight hair, athletic swimmer build with toned abs and naturally proportioned curves, WARDROBE: wearing black French lace lingerie set with matching thigh-high stockings and garter belt, SCENE: sitting cross-legged on designer carpet with natural grace, slowly crossing and uncrossing legs while seated elegantly in designer studio - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "normal"
+  },
+  "result": {
+    "prompt_id": "4c94892d-e7b4-4dcd-8c2a-17445af23c9a",
+    "images": [
+      {
+        "filename": "girl_0003_20250915_164956_euler_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

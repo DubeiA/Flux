@@ -1,0 +1,30 @@
+{
+  "id": 8,
+  "timestamp": "2025-09-15T16:51:37.583474",
+  "scenario": {
+    "location": "vintage clawfoot bathroom - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "sitting on marble bench adjusting silk robe, naturally swaying to imaginary music with fluid body movements",
+    "appearance": "stunning 18-year-old Scandinavian blonde with innocent yet seductive charm and piercing blue eyes",
+    "body_type": "curvaceous model with spectacular round ass and elegant leg positioning",
+    "clothing": "wearing passionate red silk lingerie set with gold metallic chain accents",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "naturally swaying to imaginary music with fluid body movements"
+  },
+  "clip_l": "FEATURED MODEL: stunning 18-year-old Scandinavian blonde with innocent yet seductive charm and piercing blue eyes, curvaceous model with spectacular round ass and elegant leg positioning, WARDROBE: wearing passionate red silk lingerie set with gold metallic chain accents, SCENE: sitting on marble bench adjusting silk robe, naturally swaying to imaginary music with fluid body movements in vintage clawfoot bathroom - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpm_2_ancestral",
+    "scheduler": "normal"
+  },
+  "result": {
+    "prompt_id": "f17f3954-446f-4bb5-aebc-58d69d0b169a",
+    "images": [
+      {
+        "filename": "girl_0008_20250915_165117_dpm_2_ancestral_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

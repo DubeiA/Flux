@@ -1,0 +1,33 @@
+{
+  "id": 7,
+  "batch_timestamp": "20250915_170925_267",
+  "timestamp": "2025-09-15T17:09:25.267676",
+  "scenario": {
+    "location": "yacht luxury cabin - luxurious master bedroom with silk sheets and ambient lighting",
+    "activity": "gracefully adjusting silk stockings while seated on bed edge, playfully spinning with dress flowing around graceful silhouette",
+    "appearance": "gorgeous 24-year-old Colombian model with vibrant energy and natural elegance",
+    "body_type": "thick bombshell with massive I-cup chest AND huge bubble butt proportions",
+    "clothing": "wearing midnight blue satin lingerie set with silver metallic threading",
+    "location_key": "luxury_bedroom",
+    "dynamic_elements": "playfully spinning with dress flowing around graceful silhouette"
+  },
+  "clip_l": "FEATURED MODEL: gorgeous 24-year-old Colombian model with vibrant energy and natural elegance, thick bombshell with massive I-cup chest AND huge bubble butt proportions, WARDROBE: wearing midnight blue satin lingerie set with silver metallic threading, SCENE: gracefully adjusting silk stockings while seated on bed edge, playfully spinning with dress flowing around graceful silhouette in yacht luxury cabin - luxurious master bedroom with silk sheets and ambient lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "normal"
+  },
+  "seed": 2434288633614218587,
+  "generation_time": 12.725281000137329,
+  "result": {
+    "prompt_id": "38be0afc-e313-438e-9685-1b70d3a07590",
+    "images": [
+      {
+        "filename": "girl_0007_20250915_170912_545_euler_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid three-quarter shot of an late thirties, overweight, widowed office clerk, captured on webcam. Scene: bedroom at night, with coffee mug, scattered bills, charging cables and water bottle, hair tie on wrist. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: edge cuts, subtle lens smear, minor motion blur, raw realism, faint chromatic aberration. Appearance: visible pores, light under-eye circles, fine wrinkles, slightly messy hair, hair tucked behind one ear, simple blouse with jeans. Pose: sitting on a chair, back slightly curved, one hand on thigh. Expression: faint smile, parted glossy lips, gaze down to the phone. Texture & Fabric: soft pull at waistline. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 1400373754118520991
+TIMESTAMP: 20250916_163741_090
+PROMPT_ID: 6c4a9ccf-3623-4597-9a5b-ef83b3be4be2
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late thirties female, overweight
+Profession: office clerk
+Status: widowed
+Context: evening after work at night
+Home: coffee mug, scattered bills, charging cables, water bottle, hair tie on wrist, window light partially blocked by curtains
+Imperfections: visible pores, light under-eye circles, fine wrinkles, slightly messy hair
+Psychological Detail: quiet craving for attention
+Sexual Energy: quiet heat in lips and eyes
+Ambient: quiet fridge buzz
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

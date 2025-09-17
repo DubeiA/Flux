@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid high shot of an fifty years old, curvy, widowed barista, captured on cheap phone. Scene: living room at evening, with half-empty water bottle, coffee mug, charging cables and hair tie on wrist, glasses, phone. Lighting: uneven lamp glow + weak daylight, imperfect, uneven, phone-like. Composition: imperfect selfie crop, slightly tilted, raw realism, sensor noise in shadows. Appearance: visible pores, uneven skin tone, tiny skin blemishes, light under-eye circles, loose ponytail, oversized hoodie with shorts. Pose: seated on the bed edge, one hand on thigh. Expression: calm focus, slightly open lips, gaze down to the phone. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 17048449039286885747
+TIMESTAMP: 20250916_193638_780
+PROMPT_ID: 02c22daa-b969-45e4-9a76-f8284b8ddeda
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: fifty years old female, curvy
+Profession: barista
+Status: widowed
+Context: late night before sleep at evening
+Home: half-empty water bottle, coffee mug, charging cables, hair tie on wrist, glasses, phone, uneven lamp glow + weak daylight
+Imperfections: visible pores, uneven skin tone, tiny skin blemishes, light under-eye circles
+Psychological Detail: subtle insecurity with warmth
+Sexual Energy: charged stillness, implicit desire
+Ambient: neighbor muffled music
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

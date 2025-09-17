@@ -1,0 +1,33 @@
+{
+  "id": 9,
+  "batch_timestamp": "20250915_171324_188",
+  "timestamp": "2025-09-15T17:13:24.189259",
+  "scenario": {
+    "location": "private wellness center - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "leaning seductively against bathroom mirror, gracefully turning to show profile while looking over shoulder",
+    "appearance": "beautiful 25-year-old Mediterranean woman with olive skin and sophisticated allure",
+    "body_type": "thick bombshell with massive I-cup chest AND huge bubble butt proportions",
+    "clothing": "wearing midnight blue satin lingerie set with silver metallic threading",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "gracefully turning to show profile while looking over shoulder"
+  },
+  "clip_l": "FEATURED MODEL: beautiful 25-year-old Mediterranean woman with olive skin and sophisticated allure, thick bombshell with massive I-cup chest AND huge bubble butt proportions, WARDROBE: wearing midnight blue satin lingerie set with silver metallic threading, SCENE: leaning seductively against bathroom mirror, gracefully turning to show profile while looking over shoulder in private wellness center - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpmpp_2m_sde",
+    "scheduler": "simple"
+  },
+  "seed": 3046877334364622410,
+  "generation_time": 19.02448010444641,
+  "result": {
+    "prompt_id": "d1f75846-3bf2-4b00-abd3-060a50069b77",
+    "images": [
+      {
+        "filename": "girl_0009_20250915_171305_166_dpmpp_2m_sde_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

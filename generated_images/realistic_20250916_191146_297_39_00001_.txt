@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid front shot of an early forties, average, separated barista, captured on cheap phone. Scene: bedroom at night, with half-empty water bottle, paper stacks and hair tie on wrist, bill receipts, glasses. Lighting: uneven lamp glow + weak daylight, imperfect, uneven, phone-like. Composition: minor motion blur, slightly tilted, raw realism, micro glare. Appearance: fine wrinkles, slightly messy hair, uneven skin tone, natural body folds, messy bun, simple blouse with jeans. Pose: leaning forward slightly, adjusting shirt hem. Expression: shy glow, moist lips, gaze slightly above lens. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 11164967311705606498
+TIMESTAMP: 20250916_191431_993
+PROMPT_ID: 52f60aac-ed7b-4abe-8cce-e753dbf4dff1
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early forties female, average
+Profession: barista
+Status: separated
+Context: early morning before leaving for work at night
+Home: half-empty water bottle, paper stacks, hair tie on wrist, bill receipts, glasses, uneven lamp glow + weak daylight
+Imperfections: fine wrinkles, slightly messy hair, uneven skin tone, natural body folds
+Psychological Detail: hunger for closeness
+Sexual Energy: quiet heat in lips and eyes
+Ambient: street noise through window
+Micro-motion cue (for video planning): micro tremble in phone hand suggested by blur

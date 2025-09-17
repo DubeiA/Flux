@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid front shot of an mid thirties, slim, single office clerk, captured on front selfie camera. Scene: office corner at afternoon, with coffee mug, slippers near bed, open wardrobe door and hair tie on wrist, glasses. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: edge cuts, imperfect selfie crop, raw realism, micro glare. Appearance: natural body folds, light under-eye circles, fine wrinkles, slightly messy hair, slightly tangled hair, loose cotton shirt and sweatpants. Pose: standing with relaxed shoulders, adjusting shirt hem. Expression: tired softness, moist lips, gaze into lens. Texture & Fabric: relaxed neckline with collarbone shadow. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 6630900465992803132
+TIMESTAMP: 20250916_192535_512
+PROMPT_ID: 62b14ced-9153-4c6f-ba2f-a9563ad50a12
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid thirties female, slim
+Profession: office clerk
+Status: single
+Context: early morning before leaving for work at afternoon
+Home: coffee mug, slippers near bed, open wardrobe door, hair tie on wrist, glasses, warm bedside lamp with blue TV spill
+Imperfections: natural body folds, light under-eye circles, fine wrinkles, slightly messy hair
+Psychological Detail: hunger for closeness
+Sexual Energy: charged stillness, implicit desire
+Ambient: soft clock tick
+Micro-motion cue (for video planning): micro tremble in phone hand suggested by blur

@@ -1,0 +1,30 @@
+{
+  "id": 5,
+  "timestamp": "2025-09-15T16:50:50.369277",
+  "scenario": {
+    "location": "modern zen bathroom - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "sitting by marble bathtub with rose petals and candles, gracefully turning to show profile while looking over shoulder",
+    "appearance": "sophisticated 22-year-old Japanese woman with delicate features and graceful movements",
+    "body_type": "curvaceous bombshell with spectacular bust AND impressive ass proportions",
+    "clothing": "in flowing summer dress with plunging neckline and side slit details",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "gracefully turning to show profile while looking over shoulder"
+  },
+  "clip_l": "FEATURED MODEL: sophisticated 22-year-old Japanese woman with delicate features and graceful movements, curvaceous bombshell with spectacular bust AND impressive ass proportions, WARDROBE: in flowing summer dress with plunging neckline and side slit details, SCENE: sitting by marble bathtub with rose petals and candles, gracefully turning to show profile while looking over shoulder in modern zen bathroom - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpmpp_2m_sde",
+    "scheduler": "simple"
+  },
+  "result": {
+    "prompt_id": "97bcf44c-b826-4a88-b409-37f6995b6a06",
+    "images": [
+      {
+        "filename": "girl_0005_20250915_165030_dpmpp_2m_sde_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

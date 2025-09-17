@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid front shot of an early forties, softly muscular, widowed barista, captured on cheap phone. Scene: kitchen at night, with half-empty water bottle, unmade bed, scattered bills and hair tie on wrist, remote on sofa. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: uncentered framing, imperfect selfie crop, raw realism, faint chromatic aberration. Appearance: fine wrinkles, light under-eye circles, tiny skin blemishes, messy bun, oversized hoodie with shorts. Pose: leaning forward slightly, hand near waistline. Expression: faint smile, parted glossy lips, gaze slightly above lens. Texture & Fabric: fabric stretching naturally over chest. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 2948411874571423464
+TIMESTAMP: 20250916_190613_004
+PROMPT_ID: f0ce5bce-63d2-402b-b4de-65004f628416
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early forties female, softly muscular
+Profession: barista
+Status: widowed
+Context: Sunday afternoon alone at night
+Home: half-empty water bottle, unmade bed, scattered bills, hair tie on wrist, remote on sofa, window light partially blocked by curtains
+Imperfections: fine wrinkles, light under-eye circles, tiny skin blemishes
+Psychological Detail: vulnerability
+Sexual Energy: quiet heat in lips and eyes
+Ambient: soft clock tick
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

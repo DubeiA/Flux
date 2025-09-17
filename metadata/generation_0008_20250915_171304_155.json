@@ -1,0 +1,33 @@
+{
+  "id": 8,
+  "batch_timestamp": "20250915_171304_155",
+  "timestamp": "2025-09-15T17:13:04.156246",
+  "scenario": {
+    "location": "urban apartment - contemporary penthouse living space with city skyline view",
+    "activity": "posing against floor-to-ceiling windows with city lights, confidently walking with natural hip sway and elegant posture",
+    "appearance": "captivating 22-year-old Czech model with artistic charm and natural poise",
+    "body_type": "voluptuous vixen combining gigantic natural breasts with enormous posterior curves",
+    "clothing": "wearing violet silk lingerie with crystal embellishments and sheer panels",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "confidently walking with natural hip sway and elegant posture"
+  },
+  "clip_l": "FEATURED MODEL: captivating 22-year-old Czech model with artistic charm and natural poise, voluptuous vixen combining gigantic natural breasts with enormous posterior curves, WARDROBE: wearing violet silk lingerie with crystal embellishments and sheer panels, SCENE: posing against floor-to-ceiling windows with city lights, confidently walking with natural hip sway and elegant posture in urban apartment - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpm_2_ancestral",
+    "scheduler": "normal"
+  },
+  "seed": 2187271753150499037,
+  "generation_time": 22.162869453430176,
+  "result": {
+    "prompt_id": "ac073eda-1ace-454d-8873-d163e624d6e3",
+    "images": [
+      {
+        "filename": "girl_0008_20250915_171241_994_dpm_2_ancestral_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

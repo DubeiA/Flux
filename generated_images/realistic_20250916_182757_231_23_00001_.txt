@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid three-quarter shot of an early forties, slim, separated cleaner, captured on cheap phone. Scene: living room at night, with slippers near bed, coffee mug, half-empty water bottle and bill receipts, lip balm. Lighting: soft kitchen lamp with shadows, imperfect, uneven, phone-like. Composition: uncentered framing, minor motion blur, raw realism, finger smudge. Appearance: tiny skin blemishes, fine wrinkles, natural body folds, slightly messy hair, loose ponytail, simple blouse with jeans. Pose: seated on the bed edge, one hand on thigh. Expression: tired softness, moist lips, gaze into lens. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 7288801218963318765
+TIMESTAMP: 20250916_183040_422
+PROMPT_ID: 61f5487f-5c6d-4da1-82f1-4fbe42a9a9e9
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early forties female, slim
+Profession: cleaner
+Status: separated
+Context: early morning before leaving for work at night
+Home: slippers near bed, coffee mug, half-empty water bottle, bill receipts, lip balm, soft kitchen lamp with shadows
+Imperfections: tiny skin blemishes, fine wrinkles, natural body folds, slightly messy hair
+Psychological Detail: quiet craving for attention
+Sexual Energy: suggestion, not exposure
+Ambient: street noise through window
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

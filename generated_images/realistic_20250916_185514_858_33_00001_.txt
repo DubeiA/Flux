@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid three-quarter shot of an late thirties, softly muscular, single accountant, captured on webcam. Scene: office corner at night, with crumbs on table, TV remote, half-empty water bottle and phone, remote on sofa. Lighting: uneven lamp glow + weak daylight, imperfect, uneven, phone-like. Composition: edge cuts, uncentered framing, minor motion blur, raw realism, sensor noise in shadows. Appearance: fine wrinkles, natural body folds, visible pores, slightly messy hair, slightly tangled hair, loose cotton shirt and sweatpants. Pose: leaning forward slightly, loosely crossing arms then relaxing. Expression: subtle smirk, light lip bite, gaze into lens. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 16179080365725371703
+TIMESTAMP: 20250916_185758_284
+PROMPT_ID: 7eff2b91-d10b-4f0d-b0b6-4f62cf2fd393
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late thirties female, softly muscular
+Profession: accountant
+Status: single
+Context: late night before sleep at night
+Home: crumbs on table, TV remote, half-empty water bottle, phone, remote on sofa, uneven lamp glow + weak daylight
+Imperfections: fine wrinkles, natural body folds, visible pores, slightly messy hair
+Psychological Detail: nostalgic calm
+Sexual Energy: tension through posture and gaze
+Ambient: street noise through window
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

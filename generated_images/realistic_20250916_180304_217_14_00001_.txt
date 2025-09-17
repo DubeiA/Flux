@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid three-quarter shot of an late twenties, softly muscular, widowed accountant, captured on webcam. Scene: living room at evening, with paper stacks, TV remote, open wardrobe door and lip balm, phone. Lighting: uneven lamp glow + weak daylight, imperfect, uneven, phone-like. Composition: imperfect selfie crop, uncentered framing, slightly tilted, raw realism, finger smudge. Appearance: visible pores, light under-eye circles, uneven skin tone, slightly tangled hair, simple blouse with jeans. Pose: leaning forward slightly, one hand on thigh. Expression: shy glow, parted glossy lips, gaze into lens. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 7297071759996225150
+TIMESTAMP: 20250916_180550_447
+PROMPT_ID: e47055f8-b06b-47df-aa63-3d30be32073b
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late twenties female, softly muscular
+Profession: accountant
+Status: widowed
+Context: evening after work at evening
+Home: paper stacks, TV remote, open wardrobe door, lip balm, phone, uneven lamp glow + weak daylight
+Imperfections: visible pores, light under-eye circles, uneven skin tone
+Psychological Detail: tired tenderness
+Sexual Energy: tension through posture and gaze
+Ambient: street noise through window
+Micro-motion cue (for video planning): faint hair movement from turning slightly

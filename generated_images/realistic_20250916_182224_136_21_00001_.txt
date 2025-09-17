@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid low shot of an early thirties, overweight, single barista, captured on webcam. Scene: office corner at morning, with open wardrobe door, crumbs on table and phone, lip balm, remote on sofa. Lighting: uneven lamp glow + weak daylight, imperfect, uneven, phone-like. Composition: imperfect selfie crop, minor motion blur, raw realism, finger smudge. Appearance: slightly messy hair, soft cellulite texture on thighs, tiny skin blemishes, fine wrinkles, hair tucked behind one ear, old comfy sweater and yoga pants. Pose: leaning forward slightly, hand near waistline. Expression: calm focus, parted glossy lips, gaze down to the phone. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 16559488713619644665
+TIMESTAMP: 20250916_182510_695
+PROMPT_ID: 996a4fe3-b453-4ff6-aef2-fe4992a7c29d
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early thirties female, overweight
+Profession: barista
+Status: single
+Context: Sunday afternoon alone at morning
+Home: open wardrobe door, crumbs on table, phone, lip balm, remote on sofa, uneven lamp glow + weak daylight
+Imperfections: slightly messy hair, soft cellulite texture on thighs, tiny skin blemishes, fine wrinkles
+Psychological Detail: subtle insecurity with warmth
+Sexual Energy: quiet heat in lips and eyes
+Ambient: quiet fridge buzz
+Micro-motion cue (for video planning): micro tremble in phone hand suggested by blur

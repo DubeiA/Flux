@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid three-quarter shot of an mid forties, curvy, widowed IT support specialist, captured on cheap phone. Scene: living room at morning, with half-empty water bottle, slippers near bed and glasses, lip balm. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: minor motion blur, slightly tilted, imperfect selfie crop, raw realism, micro glare. Appearance: natural body folds, light under-eye circles, asymmetrical smile, soft cellulite texture on thighs, slightly tangled hair, old comfy sweater and yoga pants. Pose: seated on the bed edge, touching hair. Expression: subtle smirk, slightly open lips, gaze into lens. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 3292923407776425555
+TIMESTAMP: 20250916_180304_166
+PROMPT_ID: 084b6e7f-3814-4f20-aee9-679a98890db7
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid forties female, curvy
+Profession: IT support specialist
+Status: widowed
+Context: early morning before leaving for work at morning
+Home: half-empty water bottle, slippers near bed, glasses, lip balm, window light partially blocked by curtains
+Imperfections: natural body folds, light under-eye circles, asymmetrical smile, soft cellulite texture on thighs
+Psychological Detail: subtle insecurity with warmth
+Sexual Energy: quiet heat in lips and eyes
+Ambient: street noise through window
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

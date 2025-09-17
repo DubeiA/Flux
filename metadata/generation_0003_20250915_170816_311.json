@@ -1,0 +1,33 @@
+{
+  "id": 3,
+  "batch_timestamp": "20250915_170816_311",
+  "timestamp": "2025-09-15T17:08:16.312100",
+  "scenario": {
+    "location": "sky villa - contemporary penthouse living space with city skyline view",
+    "activity": "dancing provocatively by panoramic windows, gracefully adjusting hair while maintaining eye contact with camera",
+    "appearance": "seductive 23-year-old Italian brunette with mature confidence, olive skin and sultry gaze",
+    "body_type": "ultra-curvy goddess with enormous natural H-cup breasts AND gigantic round ass",
+    "clothing": "wearing chic business suit with fitted jacket emphasizing waist",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "gracefully adjusting hair while maintaining eye contact with camera"
+  },
+  "clip_l": "FEATURED MODEL: seductive 23-year-old Italian brunette with mature confidence, olive skin and sultry gaze, ultra-curvy goddess with enormous natural H-cup breasts AND gigantic round ass, WARDROBE: wearing chic business suit with fitted jacket emphasizing waist, SCENE: dancing provocatively by panoramic windows, gracefully adjusting hair while maintaining eye contact with camera in sky villa - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "normal"
+  },
+  "seed": 2041418463556361513,
+  "generation_time": 10.48740530014038,
+  "result": {
+    "prompt_id": "3a573500-e7d8-43a6-baf8-8fc3636ee2e9",
+    "images": [
+      {
+        "filename": "girl_0003_20250915_170805_827_euler_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

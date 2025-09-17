@@ -1,0 +1,33 @@
+{
+  "id": 2,
+  "batch_timestamp": "20250915_170804_815",
+  "timestamp": "2025-09-15T17:08:04.815218",
+  "scenario": {
+    "location": "urban apartment - contemporary penthouse living space with city skyline view",
+    "activity": "stretching on modern furniture with architectural lighting, confidently walking with natural hip sway and elegant posture",
+    "appearance": "captivating 22-year-old Argentine woman with sophisticated charm and graceful movements",
+    "body_type": "thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist",
+    "clothing": "in flowing summer dress with plunging neckline and side slit details",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "confidently walking with natural hip sway and elegant posture"
+  },
+  "clip_l": "FEATURED MODEL: captivating 22-year-old Argentine woman with sophisticated charm and graceful movements, thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist, WARDROBE: in flowing summer dress with plunging neckline and side slit details, SCENE: stretching on modern furniture with architectural lighting, confidently walking with natural hip sway and elegant posture in urban apartment - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "simple"
+  },
+  "seed": 875964539447058821,
+  "generation_time": 10.29419231414795,
+  "result": {
+    "prompt_id": "0c084135-8ceb-4011-9b33-095584e35488",
+    "images": [
+      {
+        "filename": "girl_0002_20250915_170754_524_euler_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

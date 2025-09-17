@@ -1,0 +1,33 @@
+{
+  "id": 1,
+  "batch_timestamp": "20250915_170753_510",
+  "timestamp": "2025-09-15T17:07:53.511856",
+  "scenario": {
+    "location": "marble bathroom - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "sitting on marble bench adjusting silk robe, playfully spinning with dress flowing around graceful silhouette",
+    "appearance": "stunning 24-year-old Greek goddess with classical features and confident presence",
+    "body_type": "ultra-feminine goddess with enormous chest AND massive posterior perfection",
+    "clothing": "in luxurious black silk bra and panties with intricate Venice lace details",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "playfully spinning with dress flowing around graceful silhouette"
+  },
+  "clip_l": "FEATURED MODEL: stunning 24-year-old Greek goddess with classical features and confident presence, ultra-feminine goddess with enormous chest AND massive posterior perfection, WARDROBE: in luxurious black silk bra and panties with intricate Venice lace details, SCENE: sitting on marble bench adjusting silk robe, playfully spinning with dress flowing around graceful silhouette in marble bathroom - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpmpp_2m_sde",
+    "scheduler": "simple"
+  },
+  "seed": 1410995380692743910,
+  "generation_time": 18.815641164779663,
+  "result": {
+    "prompt_id": "cd0b8f74-bf88-4874-911c-d2db4bee5bb4",
+    "images": [
+      {
+        "filename": "girl_0001_20250915_170734_697_dpmpp_2m_sde_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

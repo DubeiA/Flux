@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid three-quarter shot of an late thirties, average, married call center operator, captured on cheap phone. Scene: kitchen at morning, with half-empty water bottle, crumbs on table, hairbrush with strands and water bottle, cheap earbuds. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: slightly tilted, imperfect selfie crop, raw realism, faint chromatic aberration. Appearance: slightly messy hair, uneven skin tone, visible pores, messy bun, simple blouse with jeans. Pose: standing with relaxed shoulders, adjusting shirt hem. Expression: shy glow, light lip bite, gaze slightly above lens. Texture & Fabric: relaxed neckline with collarbone shadow. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 14162237159787518893
+TIMESTAMP: 20250916_173245_421
+PROMPT_ID: 9e4ada79-47e9-4d06-a771-b36bd1042217
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late thirties female, average
+Profession: call center operator
+Status: married
+Context: evening after work at morning
+Home: half-empty water bottle, crumbs on table, hairbrush with strands, water bottle, cheap earbuds, window light partially blocked by curtains
+Imperfections: slightly messy hair, uneven skin tone, visible pores
+Psychological Detail: quiet craving for attention
+Sexual Energy: charged stillness, implicit desire
+Ambient: quiet fridge buzz
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

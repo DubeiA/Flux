@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid three-quarter shot of an late thirties, average, single bank employee, captured on webcam. Scene: office corner at afternoon, with coffee mug, crumbs on table, TV remote and water bottle, loose sweater on chair back, bill receipts. Lighting: uneven lamp glow + weak daylight, imperfect, uneven, phone-like. Composition: slightly tilted, imperfect selfie crop, subtle lens smear, raw realism, micro glare. Appearance: visible pores, light under-eye circles, tiny skin blemishes, slightly messy hair, short bob slightly disheveled, thin tank top and pajama pants. Pose: sitting on a chair, back slightly curved, hand near waistline. Expression: tired softness, moist lips, gaze sideways. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 8809366972115302316
+TIMESTAMP: 20250916_190327_822
+PROMPT_ID: 0de62f6d-c6c0-4f96-818c-8e6cfb023c90
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late thirties female, average
+Profession: bank employee
+Status: single
+Context: early morning before leaving for work at afternoon
+Home: coffee mug, crumbs on table, TV remote, water bottle, loose sweater on chair back, bill receipts, uneven lamp glow + weak daylight
+Imperfections: visible pores, light under-eye circles, tiny skin blemishes, slightly messy hair
+Psychological Detail: quiet craving for attention
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: street noise through window
+Micro-motion cue (for video planning): micro tremble in phone hand suggested by blur

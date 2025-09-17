@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid low shot of an fifty years old, average, widowed receptionist, captured on cheap phone. Scene: office corner at evening, with coffee mug, slippers near bed, scattered bills and loose sweater on chair back, notebook, glasses. Lighting: soft kitchen lamp with shadows, imperfect, uneven, phone-like. Composition: imperfect selfie crop, edge cuts, slightly tilted, raw realism, micro glare. Appearance: asymmetrical smile, fine wrinkles, natural body folds, hair tucked behind one ear, loose cotton shirt and sweatpants. Pose: standing with relaxed shoulders, hand near waistline. Expression: tired softness, parted glossy lips, gaze sideways. Texture & Fabric: relaxed neckline with collarbone shadow. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 16275719345743580111
+TIMESTAMP: 20250916_190859_325
+PROMPT_ID: e1b9aa6c-fa81-4758-9f7b-992e42e12657
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: fifty years old female, average
+Profession: receptionist
+Status: widowed
+Context: Sunday afternoon alone at evening
+Home: coffee mug, slippers near bed, scattered bills, loose sweater on chair back, notebook, glasses, soft kitchen lamp with shadows
+Imperfections: asymmetrical smile, fine wrinkles, natural body folds
+Psychological Detail: soft self-confidence
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: street noise through window
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

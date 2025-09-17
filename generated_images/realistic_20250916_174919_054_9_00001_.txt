@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid three-quarter shot of an early thirties, overweight, single nurse, captured on front selfie camera. Scene: living room at night, with unmade bed, paper stacks and loose sweater on chair back, notebook, throw blanket. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: imperfect selfie crop, slightly tilted, minor motion blur, raw realism, faint chromatic aberration. Appearance: asymmetrical smile, fine wrinkles, light under-eye circles, hair tucked behind one ear, thin tank top and pajama pants. Pose: seated on the bed edge, one hand on thigh. Expression: subtle smirk, parted glossy lips, gaze down to the phone. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 4988011372243368985
+TIMESTAMP: 20250916_175204_324
+PROMPT_ID: 06434739-821f-4f2b-b796-59bf841ffad8
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early thirties female, overweight
+Profession: nurse
+Status: single
+Context: Sunday afternoon alone at night
+Home: unmade bed, paper stacks, loose sweater on chair back, notebook, throw blanket, warm bedside lamp with blue TV spill
+Imperfections: asymmetrical smile, fine wrinkles, light under-eye circles
+Psychological Detail: hunger for closeness
+Sexual Energy: tension through posture and gaze
+Ambient: street noise through window
+Micro-motion cue (for video planning): faint hair movement from turning slightly

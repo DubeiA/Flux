@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid high shot of an late thirties, overweight, separated nurse, captured on front selfie camera. Scene: office corner at night, with unmade bed, hairbrush with strands and loose sweater on chair back, remote on sofa. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: minor motion blur, slightly tilted, raw realism, finger smudge. Appearance: uneven skin tone, asymmetrical smile, natural body folds, slightly tangled hair, simple blouse with jeans. Pose: seated on the bed edge, adjusting shirt hem. Expression: shy glow, moist lips, gaze sideways. Texture & Fabric: soft pull at waistline. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 14761043435787104508
+TIMESTAMP: 20250916_182224_126
+PROMPT_ID: d8883f7c-65df-47f7-9d3d-daafbd3fb6e7
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late thirties female, overweight
+Profession: nurse
+Status: separated
+Context: early morning before leaving for work at night
+Home: unmade bed, hairbrush with strands, loose sweater on chair back, remote on sofa, warm bedside lamp with blue TV spill
+Imperfections: uneven skin tone, asymmetrical smile, natural body folds
+Psychological Detail: vulnerability
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: quiet fridge buzz
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

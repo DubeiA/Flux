@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid high shot of an mid thirties, curvy, separated librarian, captured on webcam. Scene: kitchen at afternoon, with slippers near bed, scattered bills and lip balm, hair tie on wrist. Lighting: soft kitchen lamp with shadows, imperfect, uneven, phone-like. Composition: slightly tilted, subtle lens smear, edge cuts, raw realism, faint chromatic aberration. Appearance: uneven skin tone, slightly messy hair, tiny skin blemishes, messy bun, house dress with cardigan. Pose: seated on the bed edge, loosely crossing arms then relaxing. Expression: shy glow, light lip bite, gaze slightly above lens. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 15678709928781566755
+TIMESTAMP: 20250916_175734_282
+PROMPT_ID: 892833d1-aa6f-4f9e-906c-5139eaaa1893
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid thirties female, curvy
+Profession: librarian
+Status: separated
+Context: day off at home with chores at afternoon
+Home: slippers near bed, scattered bills, lip balm, hair tie on wrist, soft kitchen lamp with shadows
+Imperfections: uneven skin tone, slightly messy hair, tiny skin blemishes
+Psychological Detail: tired tenderness
+Sexual Energy: suggestion, not exposure
+Ambient: soft clock tick
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

@@ -1,0 +1,6 @@
+PROMPT:
+s2ms8ng, SUBJECT: unpretentious regular girl, around thirty, APPEARANCE: average build, natural freckles, authentic skin texture, MOOD: intimate realism, slight imperfection in lighting, SCENE: small apartment living room, uneven lamp + weak daylight, CAMERA: phone lens, slightly tilted framing, forehead cropped, uncentered
+
+SEED: 6908389118940482904
+TIMESTAMP: 20250916_153536_617
+PROMPT_ID: 0b5b9ad4-7a7e-4f3a-855c-6a51580e087e

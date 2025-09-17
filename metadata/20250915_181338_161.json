@@ -1,0 +1,33 @@
+{
+  "idx": 3,
+  "prompt_id": "c4041676-4208-4f08-aaad-d7b837d645a0",
+  "timestamp": "2025-09-15T18:13:38.162008",
+  "scenario": {
+    "location": "luxury high-rise - contemporary penthouse living space with city skyline view",
+    "activity": "reclining on luxury sofa with legs elegantly positioned, naturally swaying to imaginary music with fluid body movements",
+    "appearance": "elegant 19-year-old Norwegian beauty with natural platinum hair and ethereal grace",
+    "body_type": "ultra-feminine goddess with enormous chest AND massive posterior perfection",
+    "clothing": "wearing emerald green silk lingerie with golden chain details and cutouts",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "naturally swaying to imaginary music with fluid body movements"
+  },
+  "clip_l": "FEATURED MODEL: elegant 19-year-old Norwegian beauty with natural platinum hair and ethereal grace, ultra-feminine goddess with enormous chest AND massive posterior perfection, WARDROBE: wearing emerald green silk lingerie with golden chain details and cutouts, SCENE: reclining on luxury sofa with legs elegantly positioned, naturally swaying to imaginary music with fluid body movements in luxury high-rise - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpm_2_ancestral",
+    "scheduler": "normal"
+  },
+  "seed": 2813079066828048235,
+  "generation_time": 19.634445905685425,
+  "result": {
+    "prompt_id": "c4041676-4208-4f08-aaad-d7b837d645a0",
+    "images": [
+      {
+        "filename": "girl_20250915_181318_529_dpm_2_ancestral_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

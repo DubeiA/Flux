@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid high shot of an fifty years old, curvy, divorced cleaner, captured on front selfie camera. Scene: kitchen at afternoon, with half-empty water bottle, coffee mug, hairbrush with strands and remote on sofa, glasses. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: uncentered framing, edge cuts, raw realism, sensor noise in shadows. Appearance: asymmetrical smile, visible pores, soft cellulite texture on thighs, slightly messy hair, short bob slightly disheveled, loose cotton shirt and sweatpants. Pose: seated on the bed edge, loosely crossing arms then relaxing. Expression: subtle smirk, moist lips, gaze down to the phone. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 12803396792660362221
+TIMESTAMP: 20250916_184949_016
+PROMPT_ID: 4bc38015-797e-4c27-9e61-25927699a3da
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: fifty years old female, curvy
+Profession: cleaner
+Status: divorced
+Context: Sunday afternoon alone at afternoon
+Home: half-empty water bottle, coffee mug, hairbrush with strands, remote on sofa, glasses, window light partially blocked by curtains
+Imperfections: asymmetrical smile, visible pores, soft cellulite texture on thighs, slightly messy hair
+Psychological Detail: hunger for closeness
+Sexual Energy: charged stillness, implicit desire
+Ambient: neighbor muffled music
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

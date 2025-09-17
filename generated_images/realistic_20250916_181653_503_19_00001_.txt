@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid front shot of an early forties, curvy, widowed call center operator, captured on webcam. Scene: kitchen at afternoon, with hairbrush with strands, charging cables, crumbs on table and notebook, cheap earbuds, remote on sofa. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: uncentered framing, imperfect selfie crop, raw realism, faint chromatic aberration. Appearance: visible pores, fine wrinkles, tiny skin blemishes, messy bun, oversized hoodie with shorts. Pose: seated on the bed edge, touching hair. Expression: faint smile, parted glossy lips, gaze slightly above lens. Texture & Fabric: relaxed neckline with collarbone shadow. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 4412439967513981040
+TIMESTAMP: 20250916_181938_789
+PROMPT_ID: a67a99c3-d83b-4f6c-b310-f5c7cc787b87
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early forties female, curvy
+Profession: call center operator
+Status: widowed
+Context: day off at home with chores at afternoon
+Home: hairbrush with strands, charging cables, crumbs on table, notebook, cheap earbuds, remote on sofa, window light partially blocked by curtains
+Imperfections: visible pores, fine wrinkles, tiny skin blemishes
+Psychological Detail: soft self-confidence
+Sexual Energy: charged stillness, implicit desire
+Ambient: street noise through window
+Micro-motion cue (for video planning): micro tremble in phone hand suggested by blur

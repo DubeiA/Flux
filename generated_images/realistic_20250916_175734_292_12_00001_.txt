@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid three-quarter shot of an mid forties, curvy, single accountant, captured on cheap phone. Scene: kitchen at afternoon, with slippers near bed, hairbrush with strands, paper stacks and notebook, phone, lip balm. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: slightly tilted, subtle lens smear, raw realism, finger smudge. Appearance: light under-eye circles, natural body folds, tiny skin blemishes, short bob slightly disheveled, oversized hoodie with shorts. Pose: half-lying against cushions, fingers near lips. Expression: calm focus, light lip bite, gaze slightly above lens. Texture & Fabric: soft pull at waistline. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 3810614879065395511
+TIMESTAMP: 20250916_180019_593
+PROMPT_ID: 5d313f85-5620-41cd-a3ce-0821f2aa8560
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid forties female, curvy
+Profession: accountant
+Status: single
+Context: day off at home with chores at afternoon
+Home: slippers near bed, hairbrush with strands, paper stacks, notebook, phone, lip balm, warm bedside lamp with blue TV spill
+Imperfections: light under-eye circles, natural body folds, tiny skin blemishes
+Psychological Detail: vulnerability
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: street noise through window
+Micro-motion cue (for video planning): faint hair movement from turning slightly

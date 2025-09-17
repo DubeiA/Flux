@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, tight crop candid front shot of an late thirties, average, separated receptionist, captured on cheap phone. Scene: living room at morning, with half-empty water bottle, slippers near bed, laundry basket and cheap earbuds, water bottle, lip balm. Lighting: soft kitchen lamp with shadows, imperfect, uneven, phone-like. Composition: slightly tilted, uncentered framing, imperfect selfie crop, raw realism, sensor noise in shadows. Appearance: tiny skin blemishes, uneven skin tone, soft cellulite texture on thighs, slightly messy hair, short bob slightly disheveled, thin tank top and pajama pants. Pose: standing with relaxed shoulders, one hand on thigh. Expression: subtle smirk, moist lips, gaze into lens. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 2699040595945991036
+TIMESTAMP: 20250916_174349_557
+PROMPT_ID: b6158154-1683-4d23-bdf7-271b7ecb4cc0
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late thirties female, average
+Profession: receptionist
+Status: separated
+Context: evening after work at morning
+Home: half-empty water bottle, slippers near bed, laundry basket, cheap earbuds, water bottle, lip balm, soft kitchen lamp with shadows
+Imperfections: tiny skin blemishes, uneven skin tone, soft cellulite texture on thighs, slightly messy hair
+Psychological Detail: nostalgic calm
+Sexual Energy: quiet heat in lips and eyes
+Ambient: distant TV hum
+Micro-motion cue (for video planning): faint hair movement from turning slightly

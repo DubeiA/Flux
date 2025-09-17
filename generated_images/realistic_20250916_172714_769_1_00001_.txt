@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid three-quarter shot of an early thirties, slim, divorced cashier, captured on cheap phone. Scene: kitchen at night, with hairbrush with strands, unmade bed, crumbs on table and loose sweater on chair back, phone, lip balm. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: slightly tilted, subtle lens smear, uncentered framing, raw realism, micro glare. Appearance: asymmetrical smile, natural body folds, fine wrinkles, slightly tangled hair, oversized hoodie with shorts. Pose: leaning forward slightly, one hand on thigh. Expression: calm focus, slightly open lips, gaze sideways. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 15895957301234634283
+TIMESTAMP: 20250916_173000_126
+PROMPT_ID: 662eb905-ce59-4ba8-9bab-64d57fdd2b3d
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: early thirties female, slim
+Profession: cashier
+Status: divorced
+Context: day off at home with chores at night
+Home: hairbrush with strands, unmade bed, crumbs on table, loose sweater on chair back, phone, lip balm, warm bedside lamp with blue TV spill
+Imperfections: asymmetrical smile, natural body folds, fine wrinkles
+Psychological Detail: vulnerability
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: soft clock tick
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

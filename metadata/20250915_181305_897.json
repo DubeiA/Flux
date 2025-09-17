@@ -1,0 +1,33 @@
+{
+  "idx": 1,
+  "prompt_id": "440520a8-5a64-4989-bd46-bc61b9d1b1e9",
+  "timestamp": "2025-09-15T18:13:05.898040",
+  "scenario": {
+    "location": "hotel presidential suite - luxurious master bedroom with silk sheets and ambient lighting",
+    "activity": "sitting on bed edge in revealing lingerie with soft shadows, gently stretching arms above head to emphasize natural curves",
+    "appearance": "stunning 25-year-old Ukrainian beauty with natural grace and confident presence",
+    "body_type": "thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist",
+    "clothing": "wearing emerald green silk lingerie with golden chain details and cutouts",
+    "location_key": "luxury_bedroom",
+    "dynamic_elements": "gently stretching arms above head to emphasize natural curves"
+  },
+  "clip_l": "FEATURED MODEL: stunning 25-year-old Ukrainian beauty with natural grace and confident presence, thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist, WARDROBE: wearing emerald green silk lingerie with golden chain details and cutouts, SCENE: sitting on bed edge in revealing lingerie with soft shadows, gently stretching arms above head to emphasize natural curves in hotel presidential suite - luxurious master bedroom with silk sheets and ambient lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "simple"
+  },
+  "seed": 628589372902787706,
+  "generation_time": 10.33591914176941,
+  "result": {
+    "prompt_id": "440520a8-5a64-4989-bd46-bc61b9d1b1e9",
+    "images": [
+      {
+        "filename": "girl_20250915_181255_563_euler_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

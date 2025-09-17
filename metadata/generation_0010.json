@@ -1,0 +1,30 @@
+{
+  "id": 10,
+  "timestamp": "2025-09-15T16:52:12.233771",
+  "scenario": {
+    "location": "modern loft - contemporary penthouse living space with city skyline view",
+    "activity": "dancing provocatively by panoramic windows, elegantly leaning forward while maintaining sophisticated composure",
+    "appearance": "gorgeous 19-year-old Asian beauty with natural youthful elegance and flowing silky black hair",
+    "body_type": "thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist",
+    "clothing": "in luxurious black silk bra and panties with intricate Venice lace details",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "elegantly leaning forward while maintaining sophisticated composure"
+  },
+  "clip_l": "FEATURED MODEL: gorgeous 19-year-old Asian beauty with natural youthful elegance and flowing silky black hair, thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist, WARDROBE: in luxurious black silk bra and panties with intricate Venice lace details, SCENE: dancing provocatively by panoramic windows, elegantly leaning forward while maintaining sophisticated composure in modern loft - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "simple"
+  },
+  "result": {
+    "prompt_id": "bda666e7-64ad-4a97-a6a0-7067e6bdd038",
+    "images": [
+      {
+        "filename": "girl_0010_20250915_165201_euler_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

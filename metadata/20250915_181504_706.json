@@ -1,0 +1,33 @@
+{
+  "idx": 8,
+  "prompt_id": "87845894-8008-4f6a-be6d-f5d6d3d78426",
+  "timestamp": "2025-09-15T18:15:04.706934",
+  "scenario": {
+    "location": "luxury hotel bathroom - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "posing with fluffy towel draped artistically around curves, slowly crossing and uncrossing legs while seated elegantly",
+    "appearance": "captivating 22-year-old mixed-race woman with exotic beauty and naturally graceful movements",
+    "body_type": "fitness model build with toned curves and confident athletic posture",
+    "clothing": "in comfortable loungewear that somehow looks incredibly seductive",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "slowly crossing and uncrossing legs while seated elegantly"
+  },
+  "clip_l": "FEATURED MODEL: captivating 22-year-old mixed-race woman with exotic beauty and naturally graceful movements, fitness model build with toned curves and confident athletic posture, WARDROBE: in comfortable loungewear that somehow looks incredibly seductive, SCENE: posing with fluffy towel draped artistically around curves, slowly crossing and uncrossing legs while seated elegantly in luxury hotel bathroom - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpmpp_2m_sde",
+    "scheduler": "simple"
+  },
+  "seed": 4416370688641929814,
+  "generation_time": 19.592527389526367,
+  "result": {
+    "prompt_id": "87845894-8008-4f6a-be6d-f5d6d3d78426",
+    "images": [
+      {
+        "filename": "girl_20250915_181445_118_dpmpp_2m_sde_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

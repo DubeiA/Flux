@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid three-quarter shot of an late forties, softly muscular, separated IT support specialist, captured on cheap phone. Scene: kitchen at afternoon, with TV remote, scattered bills, crumbs on table and phone, cheap earbuds. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: subtle lens smear, imperfect selfie crop, slightly tilted, raw realism, micro glare. Appearance: slightly messy hair, fine wrinkles, visible pores, uneven skin tone, slightly tangled hair, loose cotton shirt and sweatpants. Pose: sitting on a chair, back slightly curved, touching hair. Expression: subtle smirk, parted glossy lips, gaze sideways. Texture & Fabric: fabric stretching naturally over chest. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 661582143930714103
+TIMESTAMP: 20250916_164309_188
+PROMPT_ID: 1e4bddca-1c8a-44a3-83c0-ce9729f6550d
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late forties female, softly muscular
+Profession: IT support specialist
+Status: separated
+Context: day off at home with chores at afternoon
+Home: TV remote, scattered bills, crumbs on table, phone, cheap earbuds, window light partially blocked by curtains
+Imperfections: slightly messy hair, fine wrinkles, visible pores, uneven skin tone
+Psychological Detail: nostalgic calm
+Sexual Energy: tension through posture and gaze
+Ambient: street noise through window
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

@@ -1,0 +1,33 @@
+{
+  "id": 6,
+  "batch_timestamp": "20250915_170911_532",
+  "timestamp": "2025-09-15T17:09:11.533968",
+  "scenario": {
+    "location": "designer studio - contemporary penthouse living space with city skyline view",
+    "activity": "sitting cross-legged on designer carpet with natural grace, gently stretching arms above head to emphasize natural curves",
+    "appearance": "captivating 22-year-old mixed-race woman with exotic beauty and naturally graceful movements",
+    "body_type": "PAWG goddess with gigantic bubble butt and naturally thick, powerful thighs",
+    "clothing": "wearing midnight blue satin lingerie set with silver metallic threading",
+    "location_key": "modern_penthouse",
+    "dynamic_elements": "gently stretching arms above head to emphasize natural curves"
+  },
+  "clip_l": "FEATURED MODEL: captivating 22-year-old mixed-race woman with exotic beauty and naturally graceful movements, PAWG goddess with gigantic bubble butt and naturally thick, powerful thighs, WARDROBE: wearing midnight blue satin lingerie set with silver metallic threading, SCENE: sitting cross-legged on designer carpet with natural grace, gently stretching arms above head to emphasize natural curves in designer studio - contemporary penthouse living space with city skyline view, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "simple"
+  },
+  "seed": 3752894562871722126,
+  "generation_time": 10.428677320480347,
+  "result": {
+    "prompt_id": "8e16739e-40f5-4098-9d07-32252405240e",
+    "images": [
+      {
+        "filename": "girl_0006_20250915_170901_107_euler_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

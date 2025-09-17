@@ -1,0 +1,30 @@
+{
+  "id": 14,
+  "timestamp": "2025-09-15T16:45:31.915198",
+  "scenario": {
+    "location": "infinity spa - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "posing by marble countertop with professional lighting, confidently posing with hands on hips emphasizing waist",
+    "appearance": "seductive 23-year-old Mexican beauty with passionate eyes and natural rhythm",
+    "body_type": "thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist",
+    "clothing": "wearing midnight blue satin lingerie set with silver metallic threading",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "confidently posing with hands on hips emphasizing waist"
+  },
+  "clip_l": "FEATURED MODEL: seductive 23-year-old Mexican beauty with passionate eyes and natural rhythm, thick bombshell with huge natural G-cup breasts creating dramatic contrast with narrow waist, WARDROBE: wearing midnight blue satin lingerie set with silver metallic threading, SCENE: posing by marble countertop with professional lighting, confidently posing with hands on hips emphasizing waist in infinity spa - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "simple"
+  },
+  "result": {
+    "prompt_id": "e9016c8a-707d-4fb9-ab85-50e7365e1569",
+    "images": [
+      {
+        "filename": "girl_0014_20250915_164520_euler_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

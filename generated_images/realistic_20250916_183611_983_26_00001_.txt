@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid front shot of an mid thirties, softly muscular, widowed school teacher, captured on webcam. Scene: living room at morning, with TV remote, coffee mug, paper stacks and throw blanket, bill receipts. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: imperfect selfie crop, minor motion blur, raw realism, finger smudge. Appearance: asymmetrical smile, slightly messy hair, visible pores, slightly tangled hair, thin tank top and pajama pants. Pose: standing with relaxed shoulders, touching hair. Expression: faint smile, light lip bite, gaze sideways. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 12971806354743863995
+TIMESTAMP: 20250916_183855_202
+PROMPT_ID: 3e1f1693-3021-4cdf-9a93-5816f4653dfb
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid thirties female, softly muscular
+Profession: school teacher
+Status: widowed
+Context: Sunday afternoon alone at morning
+Home: TV remote, coffee mug, paper stacks, throw blanket, bill receipts, warm bedside lamp with blue TV spill
+Imperfections: asymmetrical smile, slightly messy hair, visible pores
+Psychological Detail: nostalgic calm
+Sexual Energy: quiet heat in lips and eyes
+Ambient: street noise through window
+Micro-motion cue (for video planning): faint hair movement from turning slightly

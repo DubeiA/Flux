@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid high shot of an fifty years old, slim, separated librarian, captured on front selfie camera. Scene: kitchen at morning, with half-empty water bottle, crumbs on table, hairbrush with strands and remote on sofa, glasses, water bottle. Lighting: phone flash and dim room light, imperfect, uneven, phone-like. Composition: imperfect selfie crop, uncentered framing, raw realism, sensor noise in shadows. Appearance: slightly messy hair, visible pores, natural body folds, messy bun, thin tank top and pajama pants. Pose: half-lying against cushions, hand near waistline. Expression: calm focus, slightly open lips, gaze down to the phone. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 14662565087851186427
+TIMESTAMP: 20250916_174633_650
+PROMPT_ID: 66d88a9a-66d9-4d3d-ac73-1f820099629c
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: fifty years old female, slim
+Profession: librarian
+Status: separated
+Context: evening after work at morning
+Home: half-empty water bottle, crumbs on table, hairbrush with strands, remote on sofa, glasses, water bottle, phone flash and dim room light
+Imperfections: slightly messy hair, visible pores, natural body folds
+Psychological Detail: loneliness
+Sexual Energy: charged stillness, implicit desire
+Ambient: neighbor muffled music
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

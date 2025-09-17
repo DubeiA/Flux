@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid three-quarter shot of an late forties, softly muscular, single bank employee, captured on webcam. Scene: office corner at evening, with charging cables, half-empty water bottle and hair tie on wrist, cheap earbuds. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: imperfect selfie crop, uncentered framing, slightly tilted, raw realism, sensor noise in shadows. Appearance: light under-eye circles, soft cellulite texture on thighs, visible pores, uneven skin tone, loose ponytail, house dress with cardigan. Pose: leaning forward slightly, fingers near lips. Expression: shy glow, moist lips, gaze slightly above lens. Texture & Fabric: gentle fold at stomach. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 7152591034472163747
+TIMESTAMP: 20250916_182757_190
+PROMPT_ID: 3881d846-9104-4d1e-aeed-6b404e2466f0
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late forties female, softly muscular
+Profession: bank employee
+Status: single
+Context: Sunday afternoon alone at evening
+Home: charging cables, half-empty water bottle, hair tie on wrist, cheap earbuds, window light partially blocked by curtains
+Imperfections: light under-eye circles, soft cellulite texture on thighs, visible pores, uneven skin tone
+Psychological Detail: nostalgic calm
+Sexual Energy: suggestion, not exposure
+Ambient: soft clock tick
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

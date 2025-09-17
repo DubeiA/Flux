@@ -1,0 +1,33 @@
+{
+  "id": 7,
+  "batch_timestamp": "20250915_171240_955",
+  "timestamp": "2025-09-15T17:12:40.955996",
+  "scenario": {
+    "location": "vintage clawfoot bathroom - elegant spa bathroom with marble surfaces and warm lighting",
+    "activity": "posing by marble countertop with professional lighting, slowly crossing and uncrossing legs while seated elegantly",
+    "appearance": "elegant 25-year-old Spanish beauty with passionate charm and natural grace",
+    "body_type": "balanced hourglass figure with natural C-cup breasts and 24-inch waist",
+    "clothing": "wearing emerald green silk lingerie with golden chain details and cutouts",
+    "location_key": "spa_bathroom",
+    "dynamic_elements": "slowly crossing and uncrossing legs while seated elegantly"
+  },
+  "clip_l": "FEATURED MODEL: elegant 25-year-old Spanish beauty with passionate charm and natural grace, balanced hourglass figure with natural C-cup breasts and 24-inch waist, WARDROBE: wearing emerald green silk lingerie with golden chain details and cutouts, SCENE: posing by marble countertop with professional lighting, slowly crossing and uncrossing legs while seated elegantly in vintage clawfoot bathroom - elegant spa bathroom with marble surfaces and warm lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "normal"
+  },
+  "seed": 26222736451400725,
+  "generation_time": 12.555719137191772,
+  "result": {
+    "prompt_id": "d083d97d-4db4-416a-b05a-04145059940b",
+    "images": [
+      {
+        "filename": "girl_0007_20250915_171228_404_euler_normal_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

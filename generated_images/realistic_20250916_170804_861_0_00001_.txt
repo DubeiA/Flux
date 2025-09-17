@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid three-quarter shot of an mid forties, slim, divorced nurse, captured on front selfie camera. Scene: bedroom at night, with TV remote, slippers near bed and cheap earbuds, bill receipts. Lighting: soft kitchen lamp with shadows, imperfect, uneven, phone-like. Composition: edge cuts, imperfect selfie crop, raw realism, micro glare. Appearance: natural body folds, soft cellulite texture on thighs, tiny skin blemishes, slightly tangled hair, loose cotton shirt and sweatpants. Pose: half-lying against cushions, hand near waistline. Expression: tired softness, light lip bite, gaze slightly above lens. Texture & Fabric: soft pull at waistline. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 2951907350943073537
+TIMESTAMP: 20250916_171048_214
+PROMPT_ID: 8c7d350a-0eba-499c-81aa-cad2ec2dd96a
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid forties female, slim
+Profession: nurse
+Status: divorced
+Context: evening after work at night
+Home: TV remote, slippers near bed, cheap earbuds, bill receipts, soft kitchen lamp with shadows
+Imperfections: natural body folds, soft cellulite texture on thighs, tiny skin blemishes
+Psychological Detail: subtle insecurity with warmth
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: quiet fridge buzz
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

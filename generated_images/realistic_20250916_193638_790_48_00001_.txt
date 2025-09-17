@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid high shot of an late forties, curvy, married barista, captured on webcam. Scene: office corner at morning, with crumbs on table, hairbrush with strands, paper stacks and cheap earbuds, loose sweater on chair back. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: slightly tilted, uncentered framing, edge cuts, raw realism, sensor noise in shadows. Appearance: tiny skin blemishes, uneven skin tone, slightly messy hair, asymmetrical smile, hair tucked behind one ear, soft home T-shirt and leggings. Pose: seated on the bed edge, one hand on thigh. Expression: shy glow, moist lips, gaze sideways. Texture & Fabric: fabric stretching naturally over chest. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 13933792124550087695
+TIMESTAMP: 20250916_193924_129
+PROMPT_ID: b682cd09-6096-436f-b9cb-d4159d378cff
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late forties female, curvy
+Profession: barista
+Status: married
+Context: evening after work at morning
+Home: crumbs on table, hairbrush with strands, paper stacks, cheap earbuds, loose sweater on chair back, warm bedside lamp with blue TV spill
+Imperfections: tiny skin blemishes, uneven skin tone, slightly messy hair, asymmetrical smile
+Psychological Detail: quiet craving for attention
+Sexual Energy: suggestion, not exposure
+Ambient: soft clock tick
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

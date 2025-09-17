@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid high shot of an fifty years old, curvy, widowed office clerk, captured on front selfie camera. Scene: bedroom at evening, with half-empty water bottle, slippers near bed and remote on sofa, glasses. Lighting: soft kitchen lamp with shadows, imperfect, uneven, phone-like. Composition: uncentered framing, slightly tilted, raw realism, micro glare. Appearance: uneven skin tone, soft cellulite texture on thighs, tiny skin blemishes, fine wrinkles, hair tucked behind one ear, house dress with cardigan. Pose: leaning forward slightly, hand near waistline. Expression: faint smile, light lip bite, gaze sideways. Texture & Fabric: fabric stretching naturally over chest. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 7469898992956700122
+TIMESTAMP: 20250916_181653_488
+PROMPT_ID: d812ddb9-4b34-4b40-bde7-5ffaa1c0469c
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: fifty years old female, curvy
+Profession: office clerk
+Status: widowed
+Context: Sunday afternoon alone at evening
+Home: half-empty water bottle, slippers near bed, remote on sofa, glasses, soft kitchen lamp with shadows
+Imperfections: uneven skin tone, soft cellulite texture on thighs, tiny skin blemishes, fine wrinkles
+Psychological Detail: quiet craving for attention
+Sexual Energy: charged stillness, implicit desire
+Ambient: street noise through window
+Micro-motion cue (for video planning): gentle head sway as if stabilizing

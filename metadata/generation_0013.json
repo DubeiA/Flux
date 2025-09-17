@@ -1,0 +1,30 @@
+{
+  "id": 13,
+  "timestamp": "2025-09-15T16:45:18.897339",
+  "scenario": {
+    "location": "castle royal chamber - luxurious master bedroom with silk sheets and ambient lighting",
+    "activity": "sitting cross-legged on velvet cushions with mysterious smile, gracefully adjusting hair while maintaining eye contact with camera",
+    "appearance": "attractive 20-year-old Latina with playful energy, warm bronze skin and sensual curves",
+    "body_type": "athletic swimmer build with toned abs and naturally proportioned curves",
+    "clothing": "wearing form-fitting little black dress that accentuates every curve perfectly",
+    "location_key": "luxury_bedroom",
+    "dynamic_elements": "gracefully adjusting hair while maintaining eye contact with camera"
+  },
+  "clip_l": "FEATURED MODEL: attractive 20-year-old Latina with playful energy, warm bronze skin and sensual curves, athletic swimmer build with toned abs and naturally proportioned curves, WARDROBE: wearing form-fitting little black dress that accentuates every curve perfectly, SCENE: sitting cross-legged on velvet cushions with mysterious smile, gracefully adjusting hair while maintaining eye contact with camera in castle royal chamber - luxurious master bedroom with silk sheets and ambient lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpmpp_2m_sde",
+    "scheduler": "simple"
+  },
+  "result": {
+    "prompt_id": "8bfffd0e-a52e-4760-9239-15bcb92c9de3",
+    "images": [
+      {
+        "filename": "girl_0013_20250915_164457_dpmpp_2m_sde_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "idx": 0,
+  "prompt_id": "cd8a769f-fa93-4bf5-b4a8-f6f49cc54461",
+  "timestamp": "2025-09-15T18:12:54.494755",
+  "scenario": {
+    "location": "castle royal chamber - luxurious master bedroom with silk sheets and ambient lighting",
+    "activity": "gracefully adjusting silk stockings while seated on bed edge, gracefully turning to show profile while looking over shoulder",
+    "appearance": "elegant 19-year-old Norwegian beauty with natural platinum hair and ethereal grace",
+    "body_type": "thick-bottomed goddess with enormous posterior and femininely curved hips",
+    "clothing": "wearing sophisticated pencil skirt with fitted blazer partially unbuttoned",
+    "location_key": "luxury_bedroom",
+    "dynamic_elements": "gracefully turning to show profile while looking over shoulder"
+  },
+  "clip_l": "FEATURED MODEL: elegant 19-year-old Norwegian beauty with natural platinum hair and ethereal grace, thick-bottomed goddess with enormous posterior and femininely curved hips, WARDROBE: wearing sophisticated pencil skirt with fitted blazer partially unbuttoned, SCENE: gracefully adjusting silk stockings while seated on bed edge, gracefully turning to show profile while looking over shoulder in castle royal chamber - luxurious master bedroom with silk sheets and ambient lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "dpmpp_2m_sde",
+    "scheduler": "simple"
+  },
+  "seed": 3410056783555796204,
+  "generation_time": 21.101327657699585,
+  "result": {
+    "prompt_id": "cd8a769f-fa93-4bf5-b4a8-f6f49cc54461",
+    "images": [
+      {
+        "filename": "girl_20250915_181233_394_dpmpp_2m_sde_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

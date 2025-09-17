@@ -1,0 +1,33 @@
+{
+  "idx": 5,
+  "prompt_id": "8d6ec8c8-4284-423d-9c0c-a9d24f82189d",
+  "timestamp": "2025-09-15T18:14:11.563018",
+  "scenario": {
+    "location": "castle royal chamber - luxurious master bedroom with silk sheets and ambient lighting",
+    "activity": "gracefully adjusting silk stockings while seated on bed edge, slowly crossing and uncrossing legs while seated elegantly",
+    "appearance": "beautiful 21-year-old Eastern European with confident allure and platinum blonde hair",
+    "body_type": "ultra-curvy goddess with enormous natural H-cup breasts AND gigantic round ass",
+    "clothing": "in flowing summer dress with plunging neckline and side slit details",
+    "location_key": "luxury_bedroom",
+    "dynamic_elements": "slowly crossing and uncrossing legs while seated elegantly"
+  },
+  "clip_l": "FEATURED MODEL: beautiful 21-year-old Eastern European with confident allure and platinum blonde hair, ultra-curvy goddess with enormous natural H-cup breasts AND gigantic round ass, WARDROBE: in flowing summer dress with plunging neckline and side slit details, SCENE: gracefully adjusting silk stockings while seated on bed edge, slowly crossing and uncrossing legs while seated elegantly in castle royal chamber - luxurious master bedroom with silk sheets and ambient lighting, FULL BODY SHOT, head-to-toe, complete figure visible, no crop, standing pose, Ultra-high definition skin rendering with natural texture, Professional cinematography with intimate framing, Perfect anatomical accuracy with enhanced feminine appeal, Perfect human anatomy with realistic proportions, Correct number of limbs and fingers, Beautiful symmetric facial features, Natural authentic feminine movement with professional video standards, Luxury aesthetic with sophisticated erotic cinematography",
+  "t5xxl": "PROFESSIONAL EROTIC VIDEO: Ultra-high definition 4K cinematic production, Professional cinema camera with 85mm prime lens, Natural outdoor lighting, soft daylight, no harsh shadows, Clean background, neutral colors, professional studio setting, Elegant and sophisticated presentation, Natural beauty and graceful movements, High-end production quality, Artistic and tasteful composition",
+  "sampler_config": {
+    "sampler": "euler",
+    "scheduler": "simple"
+  },
+  "seed": 2654892695193477462,
+  "generation_time": 10.513039350509644,
+  "result": {
+    "prompt_id": "8d6ec8c8-4284-423d-9c0c-a9d24f82189d",
+    "images": [
+      {
+        "filename": "girl_20250915_181401_052_euler_simple_00001_.png",
+        "subfolder": "",
+        "type": "output"
+      }
+    ],
+    "status": "completed"
+  }
+}

@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, waist-up candid high shot of an late thirties, average, divorced school teacher, captured on webcam. Scene: office corner at night, with hairbrush with strands, scattered bills and glasses, throw blanket. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: edge cuts, minor motion blur, raw realism, micro glare. Appearance: tiny skin blemishes, light under-eye circles, visible pores, natural body folds, slightly tangled hair, soft home T-shirt and leggings. Pose: leaning forward slightly, hand near waistline. Expression: subtle smirk, light lip bite, gaze sideways. Texture & Fabric: soft pull at waistline. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 9383962592905351904
+TIMESTAMP: 20250916_192003_796
+PROMPT_ID: c9a5b7cb-2ff8-4633-b51d-ab5c21ca130e
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: late thirties female, average
+Profession: school teacher
+Status: divorced
+Context: day off at home with chores at night
+Home: hairbrush with strands, scattered bills, glasses, throw blanket, window light partially blocked by curtains
+Imperfections: tiny skin blemishes, light under-eye circles, visible pores, natural body folds
+Psychological Detail: hunger for closeness
+Sexual Energy: intimacy via gesture and fabric tension
+Ambient: soft clock tick
+Micro-motion cue (for video planning): faint hair movement from turning slightly

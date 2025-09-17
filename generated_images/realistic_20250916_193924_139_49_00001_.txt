@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, full body candid high shot of an mid forties, average, married bank employee, captured on webcam. Scene: living room at morning, with coffee mug, scattered bills and cheap earbuds, lip balm, phone. Lighting: warm bedside lamp with blue TV spill, imperfect, uneven, phone-like. Composition: minor motion blur, slightly tilted, raw realism, sensor noise in shadows. Appearance: asymmetrical smile, fine wrinkles, tiny skin blemishes, uneven skin tone, slightly tangled hair, thin tank top and pajama pants. Pose: sitting on a chair, back slightly curved, touching hair. Expression: faint smile, light lip bite, gaze down to the phone. Texture & Fabric: relaxed neckline with collarbone shadow. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 5276854019268384993
+TIMESTAMP: 20250916_194208_651
+PROMPT_ID: 89469a79-ba4d-41ff-b7b3-ac71cd85cc35
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid forties female, average
+Profession: bank employee
+Status: married
+Context: late night before sleep at morning
+Home: coffee mug, scattered bills, cheap earbuds, lip balm, phone, warm bedside lamp with blue TV spill
+Imperfections: asymmetrical smile, fine wrinkles, tiny skin blemishes, uneven skin tone
+Psychological Detail: tired tenderness
+Sexual Energy: charged stillness, implicit desire
+Ambient: street noise through window
+Micro-motion cue (for video planning): barely perceptible breath lift in chest

@@ -1,0 +1,20 @@
+PROMPT:
+s2ms8ng, half body candid low shot of an mid thirties, softly muscular, widowed librarian, captured on front selfie camera. Scene: office corner at morning, with coffee mug, charging cables, unmade bed and phone, bill receipts, cheap earbuds. Lighting: window light partially blocked by curtains, imperfect, uneven, phone-like. Composition: slightly tilted, minor motion blur, raw realism, faint chromatic aberration. Appearance: tiny skin blemishes, natural body folds, fine wrinkles, hair tucked behind one ear, oversized hoodie with shorts. Pose: sitting on a chair, back slightly curved, adjusting shirt hem. Expression: faint smile, parted glossy lips, gaze into lens. Texture & Fabric: subtle tension at hips. Mood: intimacy through imperfection, suggestion not exposure.
+
+SEED: 13234299350272175209
+TIMESTAMP: 20250916_172714_757
+PROMPT_ID: af340f56-d42a-40a8-9266-011e70da702d
+
+
+--- INTERNAL LORE (not for model) ---
+CHARACTER LORE BUILDER
+Subject: mid thirties female, softly muscular
+Profession: librarian
+Status: widowed
+Context: Sunday afternoon alone at morning
+Home: coffee mug, charging cables, unmade bed, phone, bill receipts, cheap earbuds, window light partially blocked by curtains
+Imperfections: tiny skin blemishes, natural body folds, fine wrinkles
+Psychological Detail: hunger for closeness
+Sexual Energy: tension through posture and gaze
+Ambient: quiet fridge buzz
+Micro-motion cue (for video planning): barely perceptible breath lift in chest
